@@ -1,0 +1,1 @@
+Interactive 3D solar system simulator built in Python using Ursina. Uses Newtonian gravity, vector math, colliders, and camera controls to animate planets orbiting the Sun in real time. Supports viewing one planet or all planets, clicking planets to identify them, and exploring the system in a movable 3D scene.
